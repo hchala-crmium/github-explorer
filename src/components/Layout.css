@@ -1,0 +1,38 @@
+.layout {
+  min-height: 100vh;
+  background: var(--bg, #f8fafc);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background: var(--card-bg, #fff);
+  border-bottom: 1px solid var(--border, #e2e8f0);
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary, #1a1a1a);
+  text-decoration: none;
+}
+
+.nav-logo:hover {
+  color: var(--primary, #238636);
+}
+
+.nav-link {
+  color: var(--primary, #238636);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.main {
+  padding: 0;
+}

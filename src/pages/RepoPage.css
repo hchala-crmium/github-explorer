@@ -1,0 +1,122 @@
+.repo-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.repo-header {
+  margin-bottom: 2rem;
+  padding: 2rem;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+}
+
+.repo-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.repo-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.repo-description {
+  margin: 0.5rem 0 1rem;
+  color: var(--text-secondary, #64748b);
+  font-size: 1rem;
+}
+
+.repo-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary, #64748b);
+}
+
+.repo-link {
+  color: var(--primary, #238636);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.repo-link:hover {
+  text-decoration: underline;
+}
+
+.repo-issues h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.issue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.issue-card {
+  padding: 1rem;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 8px;
+}
+
+.issue-title {
+  display: block;
+  font-weight: 600;
+  color: var(--text-primary, #1a1a1a);
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.issue-title:hover {
+  color: var(--primary, #238636);
+}
+
+.issue-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary, #64748b);
+}
+
+.issue-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.no-issues {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary, #64748b);
+}
+
+.favorite-btn {
+  padding: 0.5rem 1rem;
+  background: none;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-secondary, #64748b);
+}
+
+.favorite-btn:hover {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.favorite-btn.active {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
